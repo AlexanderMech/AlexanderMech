@@ -19,6 +19,6 @@ My aim is to help make professional CAD capabilities more accessible, intuitive 
 
 ## Support my work
 
-If you find my open-source contributions useful, you can optionally support my continued work.
+If you find my open source contributions useful, you can optionally support my continued work.
 
 [![Support via PayPal](https://img.shields.io/badge/Support%20via-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/alexandermecheng)
