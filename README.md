@@ -1,5 +1,3 @@
-# Alexander
-
 Mechanical Engineer with a strong interest in CAD, mechanical design and manufacturing.
 
 In my free time, I contribute to **[SolidCraft](https://github.com/tangency-labs/solidcraft)**, an open source parametric 3D CAD application. 
